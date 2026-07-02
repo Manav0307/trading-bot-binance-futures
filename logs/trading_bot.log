@@ -1,0 +1,24 @@
+2026-07-02 11:55:34 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-07-02 11:55:34 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 11:55:35 | ERROR    | bot.orders | Binance API error: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-07-02 11:55:35 | ERROR    | __main__ | Order failed: Binance rejected the order: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-07-02 11:58:12 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-07-02 11:58:12 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 11:58:13 | ERROR    | bot.orders | Unexpected error: 'builtin_function_or_method' object has no attribute 'time'
+2026-07-02 11:58:13 | ERROR    | __main__ | Order failed: Unexpected error: 'builtin_function_or_method' object has no attribute 'time'
+2026-07-02 12:00:44 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-07-02 12:00:44 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 12:00:45 | INFO     | bot.orders | Order response | {'orderId': 18421021383, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7b68adbdc2413fd13b1d02', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782973904142}
+2026-07-02 12:01:00 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=LIMIT quantity=0.01 price=30000.0
+2026-07-02 12:01:00 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 12:01:01 | INFO     | bot.orders | Order response | {'orderId': 18421077876, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ19267ebc82cf1c6f5af594', 'price': '30000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782973920349}
+2026-07-02 12:09:59 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=LIMIT quantity=2.03 price=30000.0
+2026-07-02 12:09:59 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 12:10:00 | INFO     | bot.orders | Order response | {'orderId': 18422677623, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ4544cbc7e1e5a2927d8fab', 'price': '30000.00', 'origQty': '2.0300', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782974459289}
+2026-07-02 12:26:53 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=LIMIT quantity=2.03 price=30000.0
+2026-07-02 12:26:53 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 12:26:54 | ERROR    | bot.orders | Binance API error: APIError(code=-2019): Margin is insufficient.
+2026-07-02 12:26:54 | ERROR    | __main__ | Order failed: Binance rejected the order: APIError(code=-2019): Margin is insufficient.
+2026-07-02 12:28:31 | INFO     | bot.orders | Order request | symbol=BTCUSDT side=BUY type=LIMIT quantity=0.01 price=30000.0
+2026-07-02 12:28:31 | DEBUG    | asyncio | Using proactor: IocpProactor
+2026-07-02 12:28:32 | INFO     | bot.orders | Order response | {'orderId': 18425718991, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJd8a4bc310beb2dfbaf51d7', 'price': '30000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782975571047}
